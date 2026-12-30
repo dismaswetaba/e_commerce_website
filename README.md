@@ -20,22 +20,28 @@ Whether someone is looking for a laptop, smartphone, bicycle, vehicle or fashion
 
 | Feature | Description |
 |---|---|
-| 🛒 Product Catalogue | Browse products organised into different categories. |
-| 📱 WhatsApp Integration | Contact the business directly through WhatsApp. |
-| 📞 Direct Communication | Reach the business through phone and email. |
-| 🗂️ Category Navigation | Easily explore different product categories. |
-| 📱 Responsive Layout | Designed to provide a good browsing experience across screen sizes. |
+| 🛒 Product Catalogue | 43 listed products organised into 8 clear categories. |
+| 🔍 Instant Search | Filter the catalogue live by product name, brand or keyword. |
+| 🏷️ Category Filter Pills | Filter products by category or jump straight to a section. |
+| 🖼️ Image Preview Lightbox | Click any product photo to preview a larger version and enquire directly. |
+| 📱 WhatsApp Integration | Enquire about any product directly on WhatsApp, including pre-filled messages. |
+| 📝 Quick Enquiry Form | Compose a WhatsApp message with name, category and question from the Contact page. |
+| ⚡ Optimized Images | Responsive WebP images with JPEG fallbacks, lazy loading and hero preloading. |
+| 📱 Responsive Layout | Fully responsive from small phones to large desktops, and works without JavaScript. |
 | ℹ️ Business Information | Learn more about General Store and its offerings. |
 
 ## 🛍️ Explore Product Categories
 
-The website brings together several product categories:
+The website brings together eight product categories:
 
-- 💻 **Electronics:** Laptops and computers.
-- 📱 **Mobile Phones:** Smartphones and related devices.
-- 🚗 **Vehicles:** Cars and motorcycles.
-- 🚲 **Bicycles:** Different bicycle options.
-- 👕 **Fashion:** Clothing and watches.
+- 💻 **Laptops & Electronics:** Laptops and computers (`#electronics`).
+- 📱 **Smartphones:** Mobile phones from different brands (`#phones`).
+- 🚗 **Cars:** Available vehicles (`#cars`).
+- 🚲 **Bicycles:** Mountain, road and electric bicycles (`#bicycles`).
+- 🏍️ **Motorcycles:** Motorbike listings (`#motorcycles`).
+- 👕 **Clothes:** Clothing options (`#clothes`).
+- ⌚ **Watches:** Wristwatches and smartwatches (`#watches`).
+- 🎧 **Headphones:** Headphones and audio accessories (`#headphones`).
 
 ## 📄 Website Pages
 
@@ -44,7 +50,7 @@ The website consists of four main pages, each serving a specific purpose.
 | Page | Purpose |
 |---|---|
 | 🏠 Home | Introduces the business and highlights products. |
-| 🛍️ Products | Displays the product catalogue and categories. |
+| 🛍️ Products | Displays the searchable, filterable product catalogue and image previews. |
 | 👤 About Us | Explains the business and what it offers. |
 | 📞 Contact | Provides direct communication channels. |
 
@@ -54,28 +60,32 @@ The project uses fundamental front-end web technologies:
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-- **HTML5** – Website structure and semantic content.
-- **CSS3** – Styling, layout and responsive design.
+- **HTML5** – Semantic page structure, accessible navigation and `<picture>` responsive images.
+- **CSS3** – Modern responsive layout (CSS Grid and Flexbox), sticky header and catalogue toolbar, custom properties and reduced-motion support.
+- **JavaScript (vanilla, `script.js`)** – Progressive enhancements: mobile navigation, live search and category filtering, product image lightbox, back-to-top button and WhatsApp enquiry form. Every page remains browsable and linked without JavaScript.
+- **WebP & JPEG optimization** – Product photos are served from `images/optimized/` using responsive WebP `srcset`s (480px, 800px and 1200px widths) with compressed 800px progressive JPEG fallbacks, explicit `width`/`height` dimensions and `loading="lazy"` / `decoding="async"`. Original images in `images/` are kept untouched.
 
 ## 📁 Project Structure
 
 ```text
 e_comerce_website/
 │
-├── index.html
-├── products.html
-├── about.html
-├── contact.html
+├── index.html          # Home page (hero, category grid, featured products, benefits)
+├── products.html       # Full catalogue (search, category filter pills, lightbox)
+├── about.html          # About Us page
+├── contact.html        # Contact channels + WhatsApp enquiry form
 │
-├── styles.css
+├── styles.css          # Complete stylesheet (layout, theme, responsive & print-friendly states)
+├── script.js           # Progressive JS enhancements (menu, search/filter, lightbox, form)
 │
 ├── images/
-│   ├── lenovo.jpg
-│   ├── iphone1.jpg
-│   ├── mountainbike.jpg
-│   ├── landcruiserprado.jpg
-│   └── ...
+│   ├── lenovo.jpg      # Original photos (preserved)
+│   ├── ...
+│   └── optimized/      # Generated web-ready images (per photo):
+│                       #   {name}-480.webp, {name}-800.webp, {name}-1200.webp
+│                       #   {name}.jpg (800px progressive JPEG fallback)
 │
 └── README.md
 ```
@@ -100,9 +110,13 @@ cd e_comerce_website
 
 **3. Open the website**
 
-Open `index.html` in your browser.
+Open `index.html` in your browser, or serve the folder locally:
 
-You can also open the project in Visual Studio Code and use the Live Server extension.
+```bash
+python3 -m http.server 8080
+```
+
+Then visit `http://localhost:8080`. You can also open the project in Visual Studio Code and use the Live Server extension. No build step or dependencies are required to run the site.
 
 ## 💬 Get in Touch
 
@@ -122,7 +136,6 @@ General Store is a project that can grow beyond its current functionality.
 
 Planned opportunities for improvement include:
 
-- Product search and filtering.
 - Individual product detail pages.
 - Shopping cart functionality.
 - Backend development and database integration.
@@ -149,6 +162,6 @@ I am interested in building practical software solutions and continuously improv
 
 **Discover more. Explore more. Connect with ease.**
 
-Built with HTML5 and CSS3.
+Built with HTML5, CSS3 and JavaScript.
 
 </div>

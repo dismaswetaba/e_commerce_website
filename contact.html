@@ -2,390 +2,331 @@
 <html lang="en">
 
 <head>
-
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description"
-          content="Contact General Store for product enquiries, prices and assistance. Reach us directly through WhatsApp, phone or email.">
-
+    <meta name="description" content="Contact General Store for product enquiries, prices and assistance. Reach us directly through WhatsApp, phone or email.">
     <meta name="author" content="Dismas Wetaba">
-
+    <meta name="theme-color" content="#0B1F33">
     <title>Contact Us | General Store</title>
-
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23F5A623'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-weight='800' font-size='34' text-anchor='middle' fill='%230B1F33'%3EG%3C/text%3E%3C/svg%3E" type="image/svg+xml">
+    <script>document.documentElement.classList.add('js');</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"></noscript>
     <link rel="stylesheet" href="styles.css">
-
 </head>
 
-<body>
-<!-- ================= HEADER ================= -->
+<body id="top">
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24" fill="currentColor"><path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.53 0 .2 5.33.2 11.88c0 2.09.55 4.13 1.59 5.93L.1 24l6.34-1.66a11.88 11.88 0 0 0 5.64 1.43h.01c6.55 0 11.88-5.33 11.88-11.88a11.8 11.8 0 0 0-3.45-8.41ZM12.09 21.75a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.76.99 1-3.67-.24-.38a9.84 9.84 0 0 1-1.52-5.21c0-5.47 4.46-9.93 9.94-9.93a9.86 9.86 0 0 1 7.03 2.91 9.86 9.86 0 0 1 2.91 7.03c0 5.47-4.46 9.93-9.95 9.93Zm5.45-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.08 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/></symbol>
+    <symbol id="icon-store" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 8h13l1 12h-15l1-12Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="icon-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="icon-zoom" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/><path d="M11 8v6M8 11h6"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+    <symbol id="icon-check-circle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3Z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 8.5-8.5h.5a8.48 8.48 0 0 1 8 8v.5Z"/></symbol>
+    <symbol id="icon-grid" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+    <symbol id="icon-cursor" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m4 3 7 17 2.5-7.5L21 10 4 3Z"/></symbol>
+    <symbol id="icon-headphones" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="13" width="4" height="7" rx="1.5"/><rect x="17" y="13" width="4" height="7" rx="1.5"/></symbol>
+    <symbol id="icon-laptop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="11" rx="1.5"/><path d="M2 19h20"/></symbol>
+    <symbol id="icon-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82Z"/><circle cx="7.5" cy="7.5" r="1"/></symbol>
+    <symbol id="icon-chevron-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="icon-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></symbol>
+</svg>
 
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <div class="topbar">
+        <div class="container topbar-inner">
+            <p class="topbar-note">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span>Direct WhatsApp enquiries &amp; friendly customer support</span>
+            </p>
+            <div class="topbar-links">
+                <a href="tel:+254704993601"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg><span>+254 704 993 601</span></a>
+                <a href="mailto:dismaswetaba76@gmail.com" class="topbar-email"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg><span>dismaswetaba76@gmail.com</span></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= HEADER ================= -->
     <header class="header">
-
         <div class="container header-container">
-
             <a href="index.html" class="logo" aria-label="General Store homepage">
-                GENERAL<span>STORE</span>
+                <span class="logo-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-store"></use></svg></span>
+                <span class="logo-text">GENERAL<span>STORE</span></span>
             </a>
 
-            <nav class="navigation" aria-label="Main navigation">
+            <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Open navigation menu">
+                <svg class="icon icon-menu" aria-hidden="true"><use href="#icon-menu"></use></svg>
+                <svg class="icon icon-close" aria-hidden="true"><use href="#icon-close"></use></svg>
+            </button>
 
+            <nav class="navigation" id="primary-navigation" aria-label="Main navigation">
                 <ul class="nav-links">
-
-                    <li>
-                        <a href="index.html">Home</a>
-                    </li>
-
-                    <li>
-                        <a href="products.html">Products</a>
-                    </li>
-
-                    <li>
-                        <a href="#categories">Categories</a>
-                    </li>
-
-                    <li>
-                        <a href="about.html" aria-current="page" >About Us</a>
-                    </li>
-
-                    <li>
-                        <a href="contact.html">Contact</a>
-                    </li>
-
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="products.html#categories">Categories</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
                 </ul>
-
             </nav>
 
-            <!-- Header WhatsApp button -->
-
-            <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20would%20like%20to%20make%20an%20enquiry."
-               class="whatsapp-btn"
-               target="_blank"
-               rel="noopener noreferrer"
-               aria-label="Contact General Store on WhatsApp">
-
-                <svg xmlns="http://www.w3.org/2000/svg"
-                     width="20"
-                     height="20"
-                     viewBox="0 0 24 24"
-                     fill="currentColor"
-                     aria-hidden="true">
-
-                    <path d="M20.52 3.48A11.82 11.82 0 0 0 12.08 0C5.53 0 .2 5.33.2 11.88c0 2.09.55 4.13 1.59 5.93L.1 24l6.34-1.66a11.88 11.88 0 0 0 5.64 1.43h.01c6.55 0 11.88-5.33 11.88-11.88a11.8 11.8 0 0 0-3.45-8.41ZM12.09 21.75a9.9 9.9 0 0 1-5.05-1.39l-.36-.21-3.76.99 1-3.67-.24-.38a9.84 9.84 0 0 1-1.52-5.21c0-5.47 4.46-9.93 9.94-9.93a9.86 9.86 0 0 1 7.03 2.91 9.86 9.86 0 0 1 2.91 7.03c0 5.47-4.46 9.93-9.95 9.93Zm5.45-7.43c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.47-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.21 5.08 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.13-.27-.2-.57-.35Z"/>
-
-                </svg>
-
-                <span>WhatsApp</span>
-
-            </a>
-
+            <div class="header-actions">
+                <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20would%20like%20to%20make%20an%20enquiry." class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Contact General Store on WhatsApp">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
         </div>
-
     </header>
-   
 
-
-    <main>
+    <!-- ================= MAIN CONTENT ================= -->
+    <main id="main-content">
 
         <!-- CONTACT HERO -->
         <section class="contact-hero">
-
-            <div class="contact-hero-content">
-
-                <p class="section-label">WE ARE HERE TO HELP</p>
-
-                <h1>Get in Touch With Us</h1>
-
-                <p>
-                    Have a question about a product? Need more information
-                    about prices or availability? We would be happy to hear
-                    from you.
-                </p>
-
-                <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20would%20like%20to%20make%20a%20product%20enquiry."
-                   class="whatsapp-btn"
-                   target="_blank"
-                   rel="noopener noreferrer">
-
-                    <svg xmlns="http://www.w3.org/2000/svg"
-                         width="20"
-                         height="20"
-                         viewBox="0 0 24 24"
-                         fill="currentColor"
-                         aria-hidden="true">
-
-                        <path d="M20.52 3.48A11.8 11.8 0 0 0 12.04 0C5.5 0 .18 5.32.18 11.86c0 2.09.55 4.13 1.6 5.93L.08 24l6.36-1.67a11.9 11.9 0 0 0 5.6 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.39-8.41ZM12.05 21.7a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.77.99 1.01-3.67-.23-.38a9.82 9.82 0 0 1-1.51-5.2c0-5.44 4.43-9.87 9.88-9.87a9.8 9.8 0 0 1 6.99 2.9 9.8 9.8 0 0 1 2.89 6.98c0 5.45-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.46-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.67-1.61-.92-2.2-.24-.57-.48-.5-.67-.51h-.57c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.48 1.69.61.71.22 1.36.19 1.87.11.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.13-.27-.2-.57-.35Z"/>
-
-                    </svg>
-
-                    <span>Chat With Us on WhatsApp</span>
-
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- CONTACT OPTIONS -->
-        <section class="contact-section" id="contact-options">
-
-            <div class="section-heading">
-
-                <h2>Contact Information</h2>
-
-                <p>
-                    Choose your preferred way to reach General Store.
-                    We welcome your product enquiries and questions.
-                </p>
-
-            </div>
-
-
-            <div class="contact-container">
-
-                <!-- WHATSAPP -->
-                <article class="contact-card">
-
-                    <h3>WhatsApp</h3>
-
-                    <p>
-                        The easiest way to enquire about products,
-                        prices and availability.
-                    </p>
-
-                    <p>
-                        <strong>+254 704 993 601</strong>
-                    </p>
-
-                    <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20would%20like%20to%20make%20an%20enquiry."
+            <div class="container">
+                <div class="contact-hero-content">
+                    <nav class="breadcrumb" aria-label="Breadcrumb">
+                        <a href="index.html">Home</a>
+                        <span class="sep" aria-hidden="true">/</span>
+                        <span aria-current="page">Contact</span>
+                    </nav>
+                    <p class="section-label">WE ARE HERE TO HELP</p>
+                    <h1>Get in Touch With Us</h1>
+                    <p>Have a question about a product? Need more information about prices or availability? We would be happy to hear from you.</p>
+                    <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20would%20like%20to%20make%20a%20product%20enquiry."
                        class="whatsapp-btn"
                        target="_blank"
                        rel="noopener noreferrer">
-
-                        <svg xmlns="http://www.w3.org/2000/svg"
-                             width="20"
-                             height="20"
-                             viewBox="0 0 24 24"
-                             fill="currentColor"
-                             aria-hidden="true">
-
-                            <path d="M20.52 3.48A11.8 11.8 0 0 0 12.04 0C5.5 0 .18 5.32.18 11.86c0 2.09.55 4.13 1.6 5.93L.08 24l6.36-1.67a11.9 11.9 0 0 0 5.6 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.39-8.41ZM12.05 21.7a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.77.99 1.01-3.67-.23-.38a9.82 9.82 0 0 1-1.51-5.2c0-5.44 4.43-9.87 9.88-9.87a9.8 9.8 0 0 1 6.99 2.9 9.8 9.8 0 0 1 2.89 6.98c0 5.45-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.46-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.14-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.67-1.61-.92-2.2-.24-.57-.48-.5-.67-.51h-.57c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.48 1.69.61.71.22 1.36.19 1.87.11.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.13-.27-.2-.57-.35Z"/>
-
-                        </svg>
-
-                        <span>Send a WhatsApp Message</span>
-
+                        <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                        <span>Chat With Us on WhatsApp</span>
                     </a>
-
-                </article>
-
-
-                <!-- PHONE -->
-                <article class="contact-card">
-
-                    <h3>Phone</h3>
-
-                    <p>
-                        You can also reach us directly by phone
-                        for product enquiries.
-                    </p>
-
-                    <p>
-                        <strong>0704993601</strong>
-                    </p>
-
-                    <a href="tel:+254704993601" class="contact-link">
-                        Call Us
-                    </a>
-
-                </article>
-
-
-                <!-- EMAIL -->
-                <article class="contact-card">
-
-                    <h3>Email</h3>
-
-                    <p>
-                        Prefer email? Send us your questions
-                        or product enquiries.
-                    </p>
-
-                    <p>
-                        <strong>dismaswetaba76@gmail.com</strong>
-                    </p>
-
-                    <a href="mailto:dismaswetaba76@gmail.com?subject=General%20Store%20Enquiry"
-                       class="contact-link">
-
-                        Send an Email
-
-                    </a>
-
-                </article>
-
+                </div>
             </div>
-
         </section>
 
+        <!-- CONTACT OPTIONS -->
+        <section class="contact-section" id="contact-options">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="section-subtitle">REACH US DIRECTLY</p>
+                    <h2>Contact Information</h2>
+                    <p>Choose your preferred way to reach General Store. We welcome your product enquiries and questions.</p>
+                </div>
+                <div class="contact-container">
+                    <!-- WHATSAPP -->
+                    <article class="contact-card">
+                        <span class="contact-icon green"><svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg></span>
+                        <h3>WhatsApp</h3>
+                        <p>The easiest way to enquire about products, prices and availability.</p>
+                        <p class="contact-value">+254 704 993 601</p>
+                        <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20would%20like%20to%20make%20an%20enquiry."
+                           class="whatsapp-btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                            <span>Send a WhatsApp Message</span>
+                        </a>
+                    </article>
+                    <!-- PHONE -->
+                    <article class="contact-card">
+                        <span class="contact-icon amber"><svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg></span>
+                        <h3>Phone</h3>
+                        <p>You can also reach us directly by phone for product enquiries.</p>
+                        <p class="contact-value">0704993601</p>
+                        <a href="tel:+254704993601" class="contact-link">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-phone"></use></svg>
+                            <span>Call Us</span>
+                        </a>
+                    </article>
+                    <!-- EMAIL -->
+                    <article class="contact-card">
+                        <span class="contact-icon blue"><svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg></span>
+                        <h3>Email</h3>
+                        <p>Prefer email? Send us your questions or product enquiries.</p>
+                        <p class="contact-value">dismaswetaba76@gmail.com</p>
+                        <a href="mailto:dismaswetaba76@gmail.com?subject=General%20Store%20Enquiry" class="contact-link">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                            <span>Send an Email</span>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
 
-        <!-- PRODUCT ENQUIRY GUIDANCE -->
+        <!-- PRODUCT ENQUIRY GUIDANCE & WHATSAPP FORM -->
         <section class="enquiry-section">
+            <div class="container enquiry-layout">
+                <div class="enquiry-content">
+                    <p class="section-label">HELPFUL TIPS</p>
+                    <h2>How to Make a Product Enquiry</h2>
+                    <p>To help us understand what you are looking for, include the following information when contacting us:</p>
+                    <ol class="enquiry-list">
+                        <li>
+                            <strong>Product name</strong>
+                            Tell us which product interests you.
+                        </li>
+                        <li>
+                            <strong>Product category</strong>
+                            Mention whether it is a laptop, phone, vehicle, bicycle, clothing item or another product.
+                        </li>
+                        <li>
+                            <strong>Your question</strong>
+                            Let us know whether you want to know the price, availability or more product details.
+                        </li>
+                    </ol>
+                    <div class="tip-box">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-info"></use></svg>
+                        <span>You can also share a screenshot or picture of the product you are interested in through WhatsApp.</span>
+                    </div>
+                </div>
 
-            <div class="enquiry-content">
-
-                <h2>How to Make a Product Enquiry</h2>
-
-                <p>
-                    To help us understand what you are looking for,
-                    include the following information when contacting us:
-                </p>
-
-                <ol>
-
-                    <li>
-                        <strong>Product name:</strong>
-                        Tell us which product interests you.
-                    </li>
-
-                    <li>
-                        <strong>Product category:</strong>
-                        Mention whether it is a laptop, phone, vehicle,
-                        bicycle, clothing item or another product.
-                    </li>
-
-                    <li>
-                        <strong>Your question:</strong>
-                        Let us know whether you want to know the price,
-                        availability or more product details.
-                    </li>
-
-                </ol>
-
-                <p>
-                    You can also share a screenshot or picture of the
-                    product you are interested in through WhatsApp.
-                </p>
-
+                <form class="contact-form enquiry-form-card" id="whatsapp-enquiry-form" action="mailto:dismaswetaba76@gmail.com" method="post" enctype="text/plain">
+                    <h2>Send a Quick Enquiry</h2>
+                    <p class="form-subtitle">Fill in your details below and we'll prepare a WhatsApp message for you to send directly.</p>
+                    <div class="form-group">
+                        <label for="enquiry-name">Your Name</label>
+                        <input type="text" id="enquiry-name" name="name" placeholder="e.g. John Kamau" autocomplete="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="enquiry-category">Product Category</label>
+                        <select id="enquiry-category" name="category">
+                            <option value="General Enquiry">General Enquiry</option>
+                            <option value="Laptops">Laptops</option>
+                            <option value="Smartphones">Smartphones</option>
+                            <option value="Cars">Cars</option>
+                            <option value="Bicycles">Bicycles</option>
+                            <option value="Motorcycles">Motorcycles</option>
+                            <option value="Clothes">Clothes</option>
+                            <option value="Watches">Watches</option>
+                            <option value="Headphones">Headphones</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="enquiry-message">Your Message</label>
+                        <textarea id="enquiry-message" name="message" placeholder="Tell us which product you are interested in and what you'd like to know..." required></textarea>
+                    </div>
+                    <button type="submit" class="whatsapp-btn">
+                        <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                        <span>Send via WhatsApp</span>
+                    </button>
+                    <div id="form-status" class="form-note" role="status" hidden>
+                        Opening WhatsApp with your message… If it didn't open, <a id="form-status-link" href="https://wa.me/254704993601" target="_blank" rel="noopener noreferrer">tap here to send it</a>.
+                    </div>
+                    <p class="form-note">No app? <a href="mailto:dismaswetaba76@gmail.com?subject=General%20Store%20Enquiry">Send your enquiry by email</a> instead.</p>
+                </form>
             </div>
-
         </section>
-
 
         <!-- FINAL CALL TO ACTION -->
         <section class="contact-cta">
-
-            <h2>Ready to Find What You Need?</h2>
-
-            <p>
-                Explore our products and contact us directly
-                whenever you need more information.
-            </p>
-
-            <a href="products.html" class="primary-btn">
-                Explore Our Products
-            </a>
-
-            <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20need%20help%20with%20a%20product."
-               class="whatsapp-btn"
-               target="_blank"
-               rel="noopener noreferrer">
-
-                <svg xmlns="http://www.w3.org/2000/svg"
-                     width="20"
-                     height="20"
-                     viewBox="0 0 24 24"
-                     fill="currentColor"
-                     aria-hidden="true">
-
-                    <path d="M20.52 3.48A11.8 11.8 0 0 0 12.04 0C5.5 0 .18 5.32.18 11.86c0 2.09.55 4.13 1.6 5.93L.08 24l6.36-1.67a11.9 11.9 0 0 0 5.6 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.15-3.39-8.41ZM12.05 21.7a9.86 9.86 0 0 1-5.02-1.37l-.36-.21-3.77.99 1.01-3.67-.23-.38a9.82 9.82 0 0 1-1.51-5.2c0-5.44 4.43-9.87 9.88-9.87a9.8 9.8 0 0 1 6.99 2.9 9.8 9.8 0 0 1 2.89 6.98c0 5.45-4.43 9.88-9.88 9.88Zm5.42-7.4c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.95 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.46-.89-.79-1.49-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.67-1.61-.92-2.2-.24-.57-.48-.5-.67-.51h-.57c-.2 0-.52.08-.8.38-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.26.48 1.69.61.71.22 1.36.19 1.87.11.57-.08 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.08-.13-.27-.2-.57-.35Z"/>
-
-                </svg>
-
-                <span>Chat on WhatsApp</span>
-
-            </a>
-
+            <div class="container">
+                <div class="cta-card">
+                    <h2>Ready to Find What You Need?</h2>
+                    <p>Explore our products and contact us directly whenever you need more information.</p>
+                    <div class="cta-buttons">
+                        <a href="products.html" class="primary-btn">
+                            Explore Our Products
+                            <svg class="icon" aria-hidden="true"><use href="#icon-arrow-right"></use></svg>
+                        </a>
+                        <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20need%20help%20with%20a%20product."
+                           class="whatsapp-btn"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                            <span>Chat on WhatsApp</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
         </section>
 
     </main>
 
-
-    <!-- FOOTER -->
-    <footer class="site-footer">
-
-        <div class="footer-content">
-
-            <div class="footer-brand">
-
-                <h2>GENERAL<span>STORE</span></h2>
-
-                <p>
-                    Your destination for discovering a variety
-                    of products in one place.
-                </p>
-
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-about">
+                <a href="index.html" class="logo" aria-label="General Store homepage">
+                    <span class="logo-mark" aria-hidden="true"><svg class="icon" aria-hidden="true"><use href="#icon-store"></use></svg></span>
+                    <span class="logo-text">GENERAL<span>STORE</span></span>
+                </a>
+                <p>Your convenient destination for exploring different products and making easy enquiries.</p>
+                <a href="https://wa.me/254704993601?text=Hello%20General%20Store." class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+                    <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                    <span>Chat With Us</span>
+                </a>
             </div>
 
-
             <div class="footer-links">
-
                 <h3>Quick Links</h3>
-
                 <ul>
                     <li><a href="index.html">Home</a></li>
                     <li><a href="products.html">Products</a></li>
+                    <li><a href="products.html#categories">Categories</a></li>
                     <li><a href="about.html">About Us</a></li>
                     <li><a href="contact.html">Contact</a></li>
                 </ul>
-
             </div>
 
+            <div class="footer-links">
+                <h3>Product Categories</h3>
+                <ul>
+                        <li><a href="products.html#electronics">Laptops</a></li>
+                        <li><a href="products.html#phones">Smartphones</a></li>
+                        <li><a href="products.html#cars">Cars</a></li>
+                        <li><a href="products.html#bicycles">Bicycles</a></li>
+                        <li><a href="products.html#motorcycles">Motorcycles</a></li>
+                        <li><a href="products.html#watches">Watches</a></li>
+                        <li><a href="products.html#headphones">Headphones</a></li>
+                </ul>
+            </div>
 
             <div class="footer-contact">
-
-                <h3>Contact Us</h3>
-
+                <h3>Contact Information</h3>
                 <p>
-                    Phone:
-                    <a href="tel:+254704993601">
-                        +254 704 993 601
-                    </a>
+                    <span class="label">Email</span>
+                    <a href="mailto:dismaswetaba76@gmail.com">dismaswetaba76@gmail.com</a>
                 </p>
-
                 <p>
-                    Email:
-                    <a href="mailto:dismaswetaba76@gmail.com">
-                        dismaswetaba76@gmail.com
-                    </a>
+                    <span class="label">Phone</span>
+                    <a href="tel:+254704993601">0704993601</a>
                 </p>
-
                 <p>
-                    <a href="https://wa.me/254704993601"
-                       target="_blank"
-                       rel="noopener noreferrer">
-
-                        WhatsApp Us
-
-                    </a>
+                    <span class="label">WhatsApp</span>
+                    <a href="https://wa.me/254704993601" target="_blank" rel="noopener noreferrer">+254 704 993 601</a>
                 </p>
-
             </div>
-
         </div>
 
-
-        <div class="footer-bottom">
-
-            <p>
-                &copy; 2026 General Store. All rights reserved.
-            </p>
-
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 General Store. All Rights Reserved.</p>
+                <p>Website developed by <a href="https://dismaswetaba.github.io/personal_website/" target="_blank" rel="noopener noreferrer">Dismas Wetaba</a>.</p>
+            </div>
         </div>
-
     </footer>
 
+    <a href="https://wa.me/254704993601?text=Hello%20General%20Store.%20I%20would%20like%20to%20make%20an%20enquiry."
+       class="floating-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with General Store on WhatsApp">
+        <svg class="icon" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+        <span class="floating-whatsapp-text">Chat on WhatsApp</span>
+    </a>
+
+    <a href="#top" class="back-to-top" aria-label="Back to top">
+        <svg class="icon" aria-hidden="true"><use href="#icon-chevron-up"></use></svg>
+    </a>
+
+    <script src="script.js" defer></script>
 </body>
 
 </html>
